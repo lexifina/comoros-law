@@ -1,0 +1,6 @@
+# Loi n° 94-012 du 6 juin 1994 autorisant le Président de la République Fédérale Islamique des Comores à ratifier la convention pour la protection, la gestion et la mise en valeur du milieu marin et des zones côtières de la région de l’Afrique Orientale, le protocole relatif aux zones protocole ainsi qu’à la faune et à la flore sauvages dans le région de l’Afrique Orientales le protocole relatif à la Coopération en matière de lutte contre la pollution des mers en cas de situation critique dans la région de l’Afrique Orientale conclues à Nairobi
+
+- Source : Recueil des textes législatifs d'ordre général, 1979 - 30 septembre 2005, tome I (Assemblée de l'Union, réalisé avec le PNUD), copie publiée par comores-droit.com (site hors service, copie Internet Archive), <http://web.archive.org/web/20240621190600id_/http://www.comores-droit.com/wp-content/dossier/Recueil.pdf>, page 165
+- Date : 1994-06-06 (date d’adoption par l’Assemblée, donnée par le texte ; date de promulgation non donnée ; la date de publication au Journal officiel n’est pas donnée par la source)
+- Couche texte : fournie par l’éditeur (PDF du Recueil)
+- Unités : 0 articles (aucun article repéré : texte intégral en un fichier)
