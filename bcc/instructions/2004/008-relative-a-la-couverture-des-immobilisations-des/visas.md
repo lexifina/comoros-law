@@ -1,0 +1,4 @@
+# Visas
+
+INSTRUCTION N° 008 / 2004 / COB, RELATIVE A LA COUVERTURE DES IMMOBILISATIONS DES INSTITUTIONS FINANCIERES DECENTRALISEES EN APPLICATION DU DECRET N° 04-069 / PR DU 22 JUIN 2004 Vu le décret n° 04-069/PR portant réglementation de l’activité des Institutions Financières Décentralisées, en ses articles 36, Vu la Loi 80-08 du 26 juin 1980 relative à la monnaie et au rôle de la Banque Centrale des Comores dans le contrôle des banques et des établissements financiers, du crédit , des changes, Vu la Loi 80-07 portant réglementation des Banques et Établissements financiers.
+Article 1er.-Les Institutions Financières Décentralisées sont tenues de respecter en permanence un rapport minimum entre leurs ressources permanentes et le montant de leurs immobilisations corporelles. Ce rapport est dénommé rapport de couverture des immobilisations.
