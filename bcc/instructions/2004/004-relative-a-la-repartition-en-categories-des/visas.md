@@ -1,0 +1,3 @@
+# Visas
+
+INSTRUCTION N° 004 / 2004 / COB, RELATIVE A LA REPARTITION EN CATEGORIES DES BANQUES ET ETABLISSEMENTS FINANCIERS, EN APPLICATION DE LA LOI N° 80-07 ARTICLE 6 ET DU DECRET N° 04-069 / PR Vu la Loi 80-07 portant réglementation des Banques et Établissements financiers, en son article 6.
