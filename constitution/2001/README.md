@@ -1,6 +1,6 @@
-# Constitution of the Republic of Comoros.
+# Constitution de l'Union des Comores du 23 décembre 2001
 
-- Source: FAO / ECOLEX (copie) (copie : ECOLEX / FAOLEX), <https://faolex.fao.org/docs/pdf/com128670.pdf>
-- Date: 2001-01-01 (Date mentionnée dans le titre ou les métadonnées ECOLEX/FAOLEX (2001-01-01).)
-- Couche texte : PDF natif
-- Unités : 122 articles
+- Source: Digithèque MJP (copie) (copie : Digithèque MJP (Université de Perpignan)), <https://mjp.univ-perp.fr/constit/km2001.htm>
+- Date: 2001-12-23 (date d'adoption par référendum citée dans le titre (23 décembre 2001))
+- Couche texte : HTML
+- Unités : 40 articles
