@@ -1,0 +1,4 @@
+# Visas
+
+INSTRUCTION N° 003 / 2004 / COB, RELATIVE A LA DEFINITION DES FONDS PROPRES DES BANQUES, DES INSTITUTIONS FINANCIERES DECENTRALISEES, ET DES AUTRES ETABLISSEMENTS FINANCIERS, EN Le secteur financier Recueil des textes relatifs à l’exercice des activités bancaires et financières – Septembre 2006 www.comores-droit.com APPLICATION DE LA LOI 80-07, DE LA LOI 80-08 ET DU DECRET N° 04-069 / PR.
+------------ Vu la Loi 80-07 portant réglementation des Banques et Établissements financiers, en son article 19-2, Vu la Loi 80-08 du 26 juin 1980 relative à la monnaie et au rôle de la Banque Centrale des Comores dans le contrôle des banques et des établissements financiers, du crédit et des changes, en son article 7, Vu le décret n° 04-069/PR portant réglementation de l’activité des Institutions Financières Décentralisées, en son article 36.
