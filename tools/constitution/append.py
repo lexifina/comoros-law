@@ -213,5 +213,109 @@ Source-status: secondary copy (facsimile of the official referendum text)
     print(subprocess.run(git + ['rev-parse', 'HEAD'], capture_output=True, text=True, check=True).stdout.strip())
 
 
-if __name__ == '__main__':
+# ---------------------------------------------------------------------------------------------------------------
+# Textes de référence nommés par le préambule (attachement aux droits définis par ces instruments) :
+# la Charte des Nations Unies, la Déclaration universelle des droits de l'homme et la Charte africaine des droits de
+# l'homme et des peuples, en français (langue officielle de l'ONU et de l'Union africaine).
+#
+#     python -X utf8 tools/constitution/append.py --international
+#
+# Télécharge les pages officielles (INTL) et écrit international/<nom>/ : preambule.md, art-NNN.md (un fichier par
+# article), structure.md (titres de chapitres et de parties, avec l'article qu'ils précèdent) et README.md.
+# Contrôle : chaque fichier figure dans le texte de la page et les fichiers mis bout à bout égalent ce texte
+# (« N/N »). Un commit par instrument, Kind: reference ; date d'auteur : midi le jour d'adoption ou d'entrée en
+# vigueur (avant 1970 : 1970-01-01, la vraie date dans le message).
+# ---------------------------------------------------------------------------------------------------------------
+import html as _html
+
+INTL = {
+    'charter-of-the-united-nations': dict(
+        url='https://www.un.org/fr/about-us/un-charter/full-text', pre='Préambule', end='\nOrganes principaux\n',
+        art=r'Article (\d+)', head=r'^Chapitre [IVX]+\s*:', title='Charte des Nations Unies',
+        about='Signée à San Francisco le 26 juin 1945 ; entrée en vigueur le 24 octobre 1945. Texte français (l\'un des '
+              'cinq textes faisant également foi), tel que publié par l\'Organisation des Nations Unies.'),
+    'universal-declaration-of-human-rights': dict(
+        url='https://www.un.org/fr/about-us/universal-declaration-of-human-rights', pre='Préambule',
+        end="\nDéclaration universelle des droits de l'homme\nTexte de la Déclaration", art=r'Article (\d+|premier)',
+        head=None, title="Déclaration universelle des droits de l'homme",
+        about="Adoptée par l'Assemblée générale des Nations Unies, résolution 217 A (III), Paris, 10 décembre 1948. "
+              "Texte français publié par l'Organisation des Nations Unies."),
+    'african-charter-on-human-and-peoples-rights': dict(
+        url='https://achpr.au.int/fr/charter/charte-africaine-des-droits-de-lhomme-et-des-peuples', pre='Preambule',
+        end='\nfr\nRatification Table:', art=r'ARTICLE (\d+)', head=r'^(?:PREMIERE|DEUXIEME|TROISIEME) PARTIE|^CHAPITRE ',
+        title="Charte africaine des droits de l'homme et des peuples",
+        about="Adoptée à Nairobi le 27 juin 1981 par la Conférence des chefs d'État et de gouvernement de l'OUA ; "
+              "entrée en vigueur le 21 octobre 1986. Texte français publié par la Commission africaine des droits de "
+              "l'homme et des peuples."),
+}
+_BLOCK = r'</?(?:p|div|br|h[1-6]|li|ul|ol|tr|td|th|table|section|article|header|footer|nav)[^>]*>'
+
+
+def _page_text(raw):
+    s = raw.decode('utf-8', 'replace')
+    s = re.sub(r'(?is)<(script|style)\b.*?</\1>', '', s)
+    s = re.sub(r'(?i)' + _BLOCK, '\n', s)
+    s = _html.unescape(re.sub(r'<[^>]+>', '', s)).replace('\u00a0', ' ')
+    return '\n'.join(line.strip() for line in s.split('\n') if line.strip())
+
+
+def _units(m, t):
+    a = t.index('\n%s\n' % m['pre']) + 1
+    body = t[a:t.index(m['end'], a)]
+    art = re.compile(r'^%s$' % m['art'])
+    isHead = (lambda x: bool(re.match(m['head'], x))) if m['head'] else (lambda x: False)
+    files, heads, cur, pend = {}, [], 'preambule', []
+    buf = {'preambule': []}
+    labels = {'preambule': 'Préambule'}
+    for line in body.split('\n')[1:]:
+        mm = art.match(line)
+        if mm:
+            n = 1 if mm.group(1) == 'premier' else int(mm.group(1))
+            cur = 'art-%03d' % n
+            labels[cur] = line
+            buf[cur] = []
+            heads += ['- %s (avant l\'%s)' % (h, line.lower() if n != 1 else 'article premier') for h in pend]
+            pend = []
+        elif isHead(line):
+            pend.append(line)
+        else:
+            buf[cur].append(line)
+    for k, lines in buf.items():
+        files[k] = '# %s\n\n%s\n' % (labels[k], '\n\n'.join(lines))
+    if heads:
+        files['structure'] = '# Structure\n\n' + '\n'.join(heads) + '\n'
+    order = ['preambule'] + sorted(k for k in files if k.startswith('art-'))
+    drop = [m['pre']] + [labels[k] for k in order[1:]]
+    src_lines = [x for x in body.split('\n') if x not in drop and not isHead(x)]
+    src = re.sub(r'\s+', ' ', ' '.join(src_lines)).strip()
+    got = [re.sub(r'\s+', ' ', files[k].split('\n', 1)[1]).strip() for k in order]
+    ok = sum(1 for g in got if g in src)
+    return files, ok, len(order), ' '.join(got) == src
+
+
+def international():
+    import datetime
+    root = Path(__file__).resolve().parents[2]
+    for name, m in INTL.items():
+        req = urllib.request.Request(m['url'], headers={'User-Agent': 'Mozilla/5.0'})
+        raw = urllib.request.urlopen(req, timeout=120).read()
+        files, ok, n, equal = _units(m, _page_text(raw))
+        print('%s: %d/%d units match; whole text equal: %s' % (name, ok, n, equal))
+        if ok != n or not equal:
+            sys.exit(1)
+        files['README'] = ('# %s\n\nTexte de référence nommé par le préambule de la Constitution de l\'Union des Comores '
+                           '(attachement aux droits qu\'il définit). Ce n\'est pas un texte de droit comorien.\n\n'
+                           '- %s\n- Source : <%s>, consultée le %s ; sha256 de la page : %s\n- Un fichier par unité : '
+                           'préambule et articles%s.\n') % (
+            m['title'], m['about'], m['url'], datetime.date.today().isoformat(), hashlib.sha256(raw).hexdigest(),
+            ', structure.md (titres de parties et de chapitres)' if 'structure' in files else '')
+        d = root / 'international' / name
+        d.mkdir(parents=True, exist_ok=True)
+        for k, v in files.items():
+            (d / (k + '.md')).write_text(v, encoding='utf-8', newline='\n')
+
+
+if __name__ == '__main__' and '--international' in sys.argv:
+    international()
+elif __name__ == '__main__':
     main()
