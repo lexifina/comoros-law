@@ -1,0 +1,6 @@
+# Loi n° 04-006/AU portant Statut Général des fonctionnaires de l’Union des Comores (promulguée par le décret n° 05-005/PR du 24 janvier 2005)
+
+- Source : Recueil des textes législatifs d'ordre général, 1979 - 30 septembre 2005, tome I (Assemblée de l'Union, réalisé avec le PNUD), copie publiée par comores-droit.com (site hors service, copie Internet Archive), <http://web.archive.org/web/20240621190600id_/http://www.comores-droit.com/wp-content/dossier/Recueil.pdf>, page 70
+- Date : 2005-01-24 (date du décret de promulgation n° 05-005/PR, donnée par le texte ; la date de publication au Journal officiel n’est pas donnée par la source)
+- Couche texte : fournie par l’éditeur (PDF du Recueil)
+- Unités : 131 articles
