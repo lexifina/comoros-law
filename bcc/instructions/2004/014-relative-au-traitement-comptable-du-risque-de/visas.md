@@ -1,0 +1,3 @@
+# Visas
+
+INSTRUCTION N° 014 / 2004 / COB, RELATIVE AU TRAITEMENT COMPTABLE DU RISQUE DE CREDIT DANS LES ETABLISSEMENTS FINANCIERS, EN APPLICATION DE LA LOI 80-07, 80-08 ET DU DECRET N° 04-069 / PR ARTICLES 36 ET 40 Vu la Loi 80-08 du 26 juin 1980 relative à la monnaie et au rôle de la Banque Centrale des Comores dans le contrôle des banques et des établissements financiers, du crédit et des changes, en son article 7, Vu la Loi 80-07 portant réglementation des Banques et Établissements financiers, en son article 45-1, Vu le décret n° 04-069/PR portant réglementation de l’activité des Institutions Financières Décentralisées, en son article 49.
