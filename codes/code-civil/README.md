@@ -1,6 +1,6 @@
-# Code Civil.
+# Code civil 1/138
 
-- Source: FAO / ECOLEX (copie) (copie : ECOLEX / FAOLEX), <https://faolex.fao.org/docs/pdf/com211638.pdf>
-- Date: 1987-09-23 (Date mentionnée dans le titre ou les métadonnées ECOLEX/FAOLEX (1987-09-23).)
+- Source: Ministère de la Justice des Comores (copie) (copie : Internet Archive capture 20250710035834 of https://justice.gouv.km/wp-content/uploads/2025/03/comores-code-civil-1974.pdf), <https://web.archive.org/web/20250710035834id_/https://justice.gouv.km/wp-content/uploads/2025/03/comores-code-civil-1974.pdf>
+- Date: 1987-09-23 (date figurant dans le titre de l'acte (1987-09-23))
 - Couche texte : PDF natif
 - Unités : 12 articles
