@@ -1,7 +1,5 @@
 # Visas
 
-1
-Texte constitutionnel   
 Constitution de l’Union des Comores adoptée par référendum le 23 
 décembre 2001  
  
