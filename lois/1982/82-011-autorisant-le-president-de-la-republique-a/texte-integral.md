@@ -1,0 +1,6 @@
+# Loi n° 82-011 du 8 mai 1982 autorisant le Président de la République à ratifier la Convention entre le Gouvernement de la République Française et le Gouvernement de la République Fédérale Islamique des Comores relative aux conditions du concours militaire technique français pour la formation, l’organisation et l’équipement des forces comoriennes ainsi que pour la formation des stagiaires militaires Comoriens dans
+
+les écoles et centres d’instruction militaires en France signée à Moroni le 4 Août 1979 (Ratification par décret N°82-095/PR du 24/12/82) L’ASSEMBLEE FEDERALE DES COMORES DELIBERANT CONFORMEMENT A LA CONSTITUTION A ADOPTE EN SA SEANCE DU 8 MAI 1982 LA LOI DONT LA TENEUR SUIT :
+ARTICLE UNIQUE : Le Président de la République est autorisé à. ratifier la Convention entre le Gouvernement de la République Française et le Gouvernement de la République Fédérale Islamique des Comores relative aux conditions du concours militaire technique français pour la formation, l’organisation et l’équipement des forces Comoriennes ainsi que pour la formation des stagiaires militaires comoriens dans les écoles et centres d’instruction militaires et France signée à Moroni le 4 Août 1979.
+Moroni, le Les Secrétaires Le Président de l’Assemblée Fédérale P.I.
+MOHAMED ALI MROIVILI ATTOUMANI SAID ABDOURHMAN BEN CHEIKH ACHIRAF
