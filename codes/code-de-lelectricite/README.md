@@ -1,6 +1,6 @@
-# Loi n°94-036 du 21 décembre 1994 portant Code de l’électricité.
+# Code de l’électricité 1/8
 
-- Source: FAOLEX / ECOLEX (copie) (copie : ECOLEX / FAOLEX), <https://faolex.fao.org/docs/pdf/com161285.pdf>
-- Date: 1994-12-21 (date mentionnée dans le titre (21 décembre 1994))
+- Source: Droit-Afrique (copie) (copie : Internet Archive capture 20180619062254 of http://www.droit-afrique.com:80/upload/doc/comores/Comores-Code-1994-electricite.pdf), <https://web.archive.org/web/20180619062254id_/http://www.droit-afrique.com:80/upload/doc/comores/Comores-Code-1994-electricite.pdf>
+- Date: 1994-12-21 (date figurant dans l'intitulé ou l'en-tête du texte (21 décembre 1994))
 - Couche texte : PDF natif
 - Unités : 16 articles
