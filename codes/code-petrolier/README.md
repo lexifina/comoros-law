@@ -1,6 +1,6 @@
 # Loi Code Pétrolier
 
-- Source: comores-droit.com (copie) (copie : Internet Archive capture 20191118135051 of http://www.comores-droit.com/wp-content/dossier/Lois/code%20p%E9trolier.pdf), <https://web.archive.org/web/20191118135051id_/http://www.comores-droit.com/wp-content/dossier/Lois/code%20p%E9trolier.pdf>
-- Date: 2001-12-23 (date mentionnée en en-tête du texte (23 Décembre 2001))
+- Source: Ministère de la Justice des Comores (copie) (copie : Internet Archive capture 20250709165036 of https://justice.gouv.km/wp-content/uploads/2025/03/comores-code-2012-petrolier.pdf), <https://web.archive.org/web/20250709165036id_/https://justice.gouv.km/wp-content/uploads/2025/03/comores-code-2012-petrolier.pdf>
+- Date: 2001-12-23 (date figurant dans le titre de l'acte (2001-12-23))
 - Couche texte : PDF natif
 - Unités : 92 articles
