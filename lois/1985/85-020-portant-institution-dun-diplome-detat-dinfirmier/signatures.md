@@ -1,0 +1,3 @@
+# Signatures
+
+Moroni, le 25 Décembre 1985 Le Président de l’Assemblée Fédérale LES SECRETAIRES MOHAMED AHMED IDJAB ABDEREMANE MOHAMED MOHAMED SAID MSOMA
