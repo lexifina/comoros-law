@@ -1,0 +1,3 @@
+# Visas
+
+INSTRUCTION N° 010 / 2004 / COB, RELATIVE A LA LIMITATION DES ENGAGEMENTS EN FAVEUR DES DIRIGEANTS ET DU PERSONNEL DES INSTITUTIONS FINANCIERES DECENTRALISEES EN APPLICATION DU DECRET N° 04-069 / PR Vu le décret n° 04-069/PR portant réglementation de l’activité des Institutions Financières Décentralisées, en ses articles 38 et 39, Vu la Loi 80-08 du 26 juin 1980 relative à la monnaie et au rôle de la Banque Centrale des Comores dans le contrôle des banques et des établissements financiers, du crédit , des changes, Vu la Loi 80-07 portant réglementation des Banques et Établissements financiers.
