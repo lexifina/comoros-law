@@ -1,0 +1,3 @@
+# Visas
+
+CODE GENERAL DES IMPOTS (LOI n° 85-018/AF du 24 décembre 1985) http://www.comores-droit.com TITRE I L'IMPOT GENERAL SUR LE REVENU 11 - CHAMP D'APPLICATION
