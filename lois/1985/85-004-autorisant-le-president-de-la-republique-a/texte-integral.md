@@ -1,0 +1,3 @@
+# Loi n° 85-004/AF du 14 mai 1985 autorisant le Président de la République à ratifier la Convention relative à l’Aviation Civile Inter- nationale (L’OACI) signée à Chicago le 7 décembre 1944
+
+L’ASSEMBLEE FEDERALE DE LA REPUBLIQUE FEDERALE ISLAMIQUE DES COMORES ARTICLE UNIQUE.- Le Président de la République est autorité à ratifier la convention relative à l’Aviation Civile Internationale (L’O.A.C.I.) signée à Chicago le 7 décembre 1944. Délibéré et adoptée en sa séance Du 14 mai 1985 LES SECRETAIRES LE PRESIDENT DE L’ASSEMBLEE FEDERLE PAR INTERIM MOHAMED SAID MSOMA MOHAMED AHMED IDJAB ABDEREMANE MOHAMED 3/15
