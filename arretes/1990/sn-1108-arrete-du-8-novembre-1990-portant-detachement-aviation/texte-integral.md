@@ -1,0 +1,3 @@
+# Arrêté du 8 novembre 1990 portant détachement (aviation civile)
+
+Par arrêté du ministre de l'équipement, du logement, des transports et de la     mer et du ministre de la coopération et du développement en date du 8     novembre 1990, M. Michelin (Yves), ingénieur principal des études et de     l'exploitation de l'aviation civile, 6e échelon, est placé en position de     détachement auprès du ministre de la coopération et du développement pour     être mis à la disposition de Sofreavia-Service, en qualité de coopérant     technique aux Comores, à compter du 19 septembre 1990, pour une période de     deux ans.
