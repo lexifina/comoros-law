@@ -1,6 +1,7 @@
-# Constitution de l'Union des Comores du 23 décembre 2001
+# 1
 
-- Source: Digithèque MJP (copie) (copie : Digithèque MJP (Université de Perpignan)), <https://mjp.univ-perp.fr/constit/km2001.htm>
-- Date: 2001-12-23 (date d'adoption par référendum citée dans le titre (23 décembre 2001))
-- Couche texte : HTML
-- Unités : 40 articles
+- Source: comores-droit.com (copie) (copie : Internet Archive capture 20111124114226 of http://www.comores-droit.com/Constitutions/UniondeComoresde23dec01), <https://web.archive.org/web/20111124114226id_/http://www.comores-droit.com/Constitutions/UniondeComoresde23dec01>
+- Date: 2001-12-23 (date mentionnée en en-tête du texte (23 
+décembre 2001))
+- Couche texte : PDF natif
+- Unités : 37 articles
