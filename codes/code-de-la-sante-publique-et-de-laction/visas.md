@@ -1,26 +1,3 @@
 # Visas
 
-UNION DES COMORES
-Unité – Solidarité – Développement
------- 
-LOI N°11-001/AU
-Portant Code de la Santé Publique
-Conformément aux dispositions de l’Article 19 de la Constitution de l’Union des Comores du 23 
-Décembre 2001, l’Assemblée a délibéré et adopté la loi dont la teneur suit :
-_______________________________________________________________________________________
-Code de la Santé Publique
-
-LIVRE I
-DISPOSITIONS GENERALES
-Conformément au paragraphe 2  alinéa 11  du préambule de la Constitution de l’Union des  
-Comores relatifs au droit de la santé, l’objet de la présente loi est d’énoncer les règles  
-juridiques applicables aux activités et aux structures de santé qui doivent assurer la  
-protection et la promotion sanitaires de l’individu, de la famille et de la collectivité.
-La Politique Nationale de Santé s’inspire des orientations du Document de Stratégie de  
-Réduction de la Pauvreté (DSRP) et de la nouvelle configuration du système national de  
-santé. 
-Le  présent  Code  prend  en  compte  les  dispositions  de  la  Loi  Référendaire  portant  
-révision de la Constitution de l’Union des Comores du 23 décembre 2001, promulguée par  
-le Décret N° 09-066/PR du 23 mai 2009. 
-TITRE I.-
-PRINCIPES FONDAMENTAUX
+Comores Code de la santé publique et de l’action sociale 1/40 Comores Code de la santé publique et de l’action sociale pour le bien être de la population Loi n°95-013 du 24 juin 1995 [NB - Loi n°95-013 du 24 juin 1995 portant Code de la santé publique et de l’action sociale pour le bien être de la population] Livre 1 - Dispositions générales Conformément au préambule (paragraphe 3 n°13) et à l’article 45 alinéa 2 n°26 de la Constitution de la République Fédérale Islamique des Comores relatifs au droit à la santé et à l’organisation du système sanitaire, l’objet de la présente loi est d’énoncer les règles juridiques applicables aux activités et aux structures de santé qui doivent assurer la protection et la promotion sanitaires de l’individu, de la famille et de la collectivité. Titre 1 - Principes fondamentaux Chapitre 1 - La protection et la promotion de la sante
