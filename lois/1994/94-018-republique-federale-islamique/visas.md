@@ -25,4 +25,4 @@ ASSEMBLEE FEDERALE
                  L’Assemblée a délibéré et adopté conformément à
 
                l’article 45 de la constitution, la loi dont la teneur suit :
-                                                   17
+                                                   17
