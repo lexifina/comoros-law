@@ -1,6 +1,6 @@
-# Constitution de l'Union des Comores du 23 décembre 2001
+# Constitution de l'Union des Comores (version consolidée en 2009)
 
-- Source: Digithèque MJP (copie) (copie : Digithèque MJP (Université de Perpignan)), <https://mjp.univ-perp.fr/constit/km2001.htm>
-- Date: 2001-12-23 (date d'adoption par référendum citée dans le titre (23 décembre 2001))
+- Source: Digithèque MJP (copie) (copie : Digithèque MJP (Université de Perpignan)), <https://mjp.univ-perp.fr/constit/km2009.htm>
+- Date: 2009-05-17 (date du référendum de révision constitutionnelle (17 mai 2009))
 - Couche texte : HTML
-- Unités : 40 articles
+- Unités : 58 articles
