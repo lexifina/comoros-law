@@ -1,0 +1,3 @@
+# Visas
+
+LOI N°12-011/AU DU 28 JUIN 2012, RELATIVE A LA LOI PORTANT REGLEMENTATION ET ORGANISATION DU CREDIT BAIL EN UNION DES COMORES LE PRESIDENT DE L'UNION, Vu la Constitution de l’Union des Comores du 23 décembre 2001, révisée, notamment en son article 17 ; DECRETE:
