@@ -1,6 +1,6 @@
-# Loi Code Pétrolier
+# Loi n°12-19/AU du 27 décembre 2012 portant Code Pétrolier.
 
-- Source: Ministère de la Justice des Comores (copie) (copie : Internet Archive capture 20250709165036 of https://justice.gouv.km/wp-content/uploads/2025/03/comores-code-2012-petrolier.pdf), <https://web.archive.org/web/20250709165036id_/https://justice.gouv.km/wp-content/uploads/2025/03/comores-code-2012-petrolier.pdf>
-- Date: 2001-12-23 (date figurant dans le titre de l'acte (2001-12-23))
+- Source: FAOLEX / ECOLEX (copie) (copie : ECOLEX / FAOLEX), <https://faolex.fao.org/docs/pdf/com167536.pdf>
+- Date: 2012-12-27 (date mentionnée dans le titre (du 27 décembre 2012))
 - Couche texte : PDF natif
 - Unités : 92 articles
