@@ -1,0 +1,5 @@
+# Article 378 l
+
+’individu arrêté en flagrant délit et déféré devant le procureur de la République, 
+conformément à l’article 63 du présent code, est, s’il a été placé sous mandat de dépôt, 
+traduit sur le champ à l’audience tu tribunal.
