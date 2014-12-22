@@ -1,0 +1,9 @@
+# Article 479 l
+
+’opposition est non avenue si l’opposant ne comparaît pas à la date qui lui est fixée soit 
+par la notification à lui faite verbalement est constatée par procès-verbal au moment où 
+
+101 
+ 
+l’opposition a été formée, soit par une nouvelle citation, délivrée à la personne de 
+l’intéressé, conformément aux dispositions des articles 538 et suivants.
