@@ -1,0 +1,5 @@
+# Article 187 l
+
+’inculpé à l’égard de laquelle le juge d’instruction a dit n’y avoir lieu à suivre ne peut plus 
+être recherché à l’occasion du même fait, à moins qu’il ne survienne de nouvelles 
+charges.
