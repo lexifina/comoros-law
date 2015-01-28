@@ -1,0 +1,5 @@
+# Visas
+
+Règlement n °011/2015/BCC/DSBR relatif au dispositif de contrôle interne, de gestion et de maitrise des risques des établissements de crédit Vu la loi 80/08 du 26 Juin 1980 relative à la monnaie et au rôle de la banque centrale des Comores dans le contrôle des banques, des établissements financiers, du crédit, des changes et notamment en ses articles 6 et 7 ; Vu la loi bancaire n°13-003/AU du 12 juin 2013 portant réglementation de l’activité des institutions financières en ses articles26, 36 et 103;
+Vu la loi bancaire n°12-008/AU du 28 juin 2012 portant lutte contre le blanchiment d’argent et le financement du terrorisme ;
+Vu la loi 12-011/AU du 28 juin 2012 portant réglementation et organisation du crédit-bail ; LE GOUVERNEUR DE LA BANQUE CENTRALE DES COMORES Fixe les règles organisant le dispositif de contrôle interne, de gestion et de maîtrise des risques des établissements de crédit en application à l’article 36 de la loi 13-003/AU TITRE I : Définitions et dispositions générales Chapitre I : Définitions.
