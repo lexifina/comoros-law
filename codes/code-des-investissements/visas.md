@@ -1,12 +1,11 @@
 # Visas
 
-www.Droit-Afrique.com  Comores 
- 
-Code des investissements 1995 (Abrogé) 1/7
-Comores 
-Code des investissements 1995 (Abrogé) 
-Loi n°95-015 
-[NB - Loi n°95-015/AF portant Code des investissements 
-Abrogée par la loi n°07-010 du 31 août 2007 portant Code des investissements] 
- 
-Titre 1 - Du domaine d’application
+www.droit‐afrique.com Comores
+Code des Investissements 1
+Comores
+Cod e de s Investissement s
+Loi n°20‐035/AU du 28 décembre 2020
+[NB ‐ Loi n°20‐035/AU du 28 décembre 2020 portant Code des Investissements
+Promulguée par le décret n°21‐006/PR du 30 janvier 2021]
+Section 1 ‐ Définitions et interprétation
+Définitions
