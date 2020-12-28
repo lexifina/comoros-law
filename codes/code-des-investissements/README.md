@@ -1,6 +1,6 @@
-# Code des investissements 1995 (Abrogé) 1/7
+# Loi n°20‐035/AU du 28 décembre 2020 portant Code des Investissements
 
-- Source: Droit-Afrique (copie) (copie : Internet Archive capture 20240703033132 of http://www.droit-afrique.com/upload/doc/comores/Comores-Code-1995-des-investissements_Abroge.pdf), <https://web.archive.org/web/20240703033132id_/http://www.droit-afrique.com/upload/doc/comores/Comores-Code-1995-des-investissements_Abroge.pdf>
-- Date: 2007-08-31 (date figurant dans l'intitulé ou l'en-tête du texte (31 août 2007))
+- Source: FAO / ECOLEX (copie) (copie : ECOLEX / FAOLEX), <https://faolex.fao.org/docs/pdf/com205073.pdf>
+- Date: 2020-12-28 (Date mentionnée dans le titre ou le texte (2020-12-28).)
 - Couche texte : PDF natif
-- Unités : 30 articles
+- Unités : 36 articles
