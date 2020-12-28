@@ -1,3 +1,3 @@
 # Visas
 
-Comores Code des investissements 2007 1/10 Comores Code des investissements Loi du 31 août 2007 [NB - Loi du 31 août 2007 portant Code des investissements] Titre 1 - Définitions, champ d’application et objectifs
+www.droit‐afrique.com Comores Code des Investissements Comores Code des Investissements Loi n°20‐035/AU du 28 décembre 2020 [NB ‐ Loi n°20‐035/AU du 28 décembre 2020 portant Code des Investissements Promulguée par le décret n°21‐006/PR du 30 janvier 2021] Section 1 ‐ Définitions et interprétation Définitions
