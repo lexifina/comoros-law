@@ -1,6 +1,6 @@
-# Loi du 31 août 2007 portant Code des investissements.
+# Loi n°20‐035/AU du 28 décembre 2020 portant Code des Investissements
 
-- Source: FAO / ECOLEX (copie) (copie : ECOLEX / FAOLEX), <https://faolex.fao.org/docs/pdf/com167535.pdf>
-- Date: 2007-08-31 (Date mentionnée dans le titre ou le texte (2007-08-31).)
+- Source: FAO / ECOLEX (copie) (copie : ECOLEX / FAOLEX), <https://faolex.fao.org/docs/pdf/com205073.pdf>
+- Date: 2020-12-28 (Date mentionnée dans le titre ou le texte (2020-12-28).)
 - Couche texte : PDF natif
-- Unités : 37 articles
+- Unités : 36 articles
