@@ -1,10 +1,25 @@
-Facts in this repository come from two sources.
+Law texts. The Union of the Comoros is a member state of OAPI; under the Bangui Agreement, Annex VII, article 6,
+official texts of a legislative, administrative or judicial nature are not protected by copyright. The texts of
+constitutions, codes, laws, ordinances, decrees, orders and deliberations in this repository are such official texts.
 
-Wikidata (https://www.wikidata.org/): CC0 1.0 Universal.
+Sources of the law texts, and their terms:
 
-United Nations Treaty Collection (https://treaties.un.org/): the treaty names and the dates of treaty actions are facts. No other text from the UN pages is reproduced. Source credit: United Nations Treaty Collection, status pages of multilateral treaties deposited with the Secretary-General.
+- FAOLEX (FAO Legal Database, https://faolex.fao.org/): copies of the official texts. FAO terms of use
+  (https://www.fao.org/contact-us/terms/en/): reuse for non-commercial purposes with acknowledgement of the source.
+  Source credit: FAOLEX, FAO Legal Database; each text's FAOLEX PDF is named in its README and commit trailers.
+- WIPO Lex (https://www.wipo.int/wipolex/): copies of the official texts. WIPO website content: CC BY 4.0
+  (https://www.wipo.int/web/terms-of-use). Source credit: WIPO Lex.
+- Ministère des Finances et du Budget de l'Union des Comores (https://finances.gouv.km/): official texts it publishes.
 
-This repository holds no law text.
+Facts in this repository (catalogue, treaty actions, legal-system) come from:
 
-Lexifina's own contributions (the arrangement of the history, the commit messages, the tables and the
+- Wikidata (https://www.wikidata.org/): CC0 1.0 Universal.
+- United Nations Treaty Collection (https://treaties.un.org/): the treaty names and the dates of treaty actions are
+  facts. No other text from the UN pages is reproduced. Source credit: United Nations Treaty Collection, status pages
+  of multilateral treaties deposited with the Secretary-General.
+- WIPO Lex member profile (CC BY 4.0): titles, subjects and dates only.
+
+Not used: justice.gouv.km, whose legal notice forbids any reproduction without prior authorisation.
+
+Lexifina's own contributions (the arrangement of the history, the file layout, the commit messages, the tables and the
 tools) are dedicated to the public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
