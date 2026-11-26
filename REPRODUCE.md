@@ -9,6 +9,16 @@ This file is written by the build on 2026-10-30, the day the source data was ret
 | Wikidata (CC0) | <https://www.wikidata.org/wiki/Q970> | 2026-10-30 | CC0 1.0 Universal |
 | UN Treaty Collection (MTDSG status pages) | <https://treaties.un.org/> | 2026-10-29 | Facts only (treaty action, date, depositary); no text copied |
 | WIPO Lex member profile | <https://www.wipo.int/wipolex/en/members/profile/KM> | 2026-10-30 | WIPO content: CC BY 4.0 (https://www.wipo.int/web/terms-of-use); only facts copied |
+| FAOLEX records for the Comoros (from the public sitemaps) and their PDFs | <https://faolex.fao.org/> | 2026-11-26 | Official texts (Bangui Agreement, Annex VII, art. 6); FAO terms, credit FAOLEX |
+| WIPO Lex law records (French PDFs) | <https://www.wipo.int/wipolex/en/members/profile/KM> | 2026-11-26 | Official texts; WIPO content CC BY 4.0 |
+| Ministère des Finances, WordPress media listing | <https://finances.gouv.km/wp-json/wp/v2/media> | 2026-11-26 | Official texts |
+
+The law text (`constitution/`, `codes/`, `lois/`, `ordonnances/`, `decrets/`, `arretes/`, `deliberations/`) was added on
+2026-11-26 by a separate runner, `km_build.py acts` (kept with Lexifina's build scripts): it reads each record, keeps
+only PDFs with a usable text layer (no OCR), takes the kind, number and date from the title (or the promulgation decree,
+or FAOLEX's `date_of_text` when the title has none), splits the text one file per article, and commits one version
+per text at 12:00 Indian/Comoro on that date, appended on top of the history below. Held texts (scans, broken text
+layers, unparsed titles, English translations) are listed in the runner's state, not in this repository.
 
 Every word of law in this repository comes from these sources. Lexifina reads them and records each act's dated versions, and the laws that made each change, in one corpus file. This repository is built from that file.
 
