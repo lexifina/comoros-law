@@ -114,6 +114,193 @@
    "articles": 7
   },
   {
+   "id": "bcc/circulaires/2012/002-relative-a-la-publication-par-les-banques-les",
+   "kind": "circulaire",
+   "number": "002/2012/COB",
+   "date": "2012-03-06",
+   "title": "Circulaire n° 002/2012/COB du 6 mars 2012 relative à la publication par les Banques, les établissements financiers et les institutions financières décentralisées des produits et services proposés à leur clientèle",
+   "source": "https://banque-comores.km/uploads/DOCUMENTS/Recueil_des_textes.pdf",
+   "record": "bccrec:circulairen0022012cobrelativealapublicationparlesbanqueslese",
+   "text_layer": "born-digital",
+   "articles": 5
+  },
+  {
+   "id": "bcc/circulaires/2015/001-relative-a-la-remise-des-situations-comptables",
+   "kind": "circulaire",
+   "number": "001/2015/BCC/DSBR",
+   "date": "2015-01-28",
+   "title": "Circulaire n° 001 /2015/ BCC/DSBR du 28 janvier 2015 relative a la remise des situations comptables périodiques par les établissements de crédit en application du règlement n°006/2015/BCC/DSBR",
+   "source": "https://banque-comores.km/uploads/DOCUMENTS/Recueil_des_textes.pdf",
+   "record": "bccrec:circulairen0012015bccdsbrrelativealaremisedessituationscompt",
+   "text_layer": "born-digital",
+   "articles": 4
+  },
+  {
+   "id": "bcc/reglements/2015/001-relatif-au-capital-social-minimum-des",
+   "kind": "reglement",
+   "number": "001/2015/BCC/DSBR",
+   "date": "2015-01-28",
+   "title": "Règlement n° 001/2015/BCC/DSBR du 28 janvier 2015 relatif au capital social minimum des institutions financières en application a la loi 13-003/AU.",
+   "source": "https://banque-comores.km/uploads/DOCUMENTS/Recueil_des_textes.pdf",
+   "record": "bccrec:reglementn0012015bccdsbrrelatifaucapitalsocialminimumdesinst",
+   "text_layer": "born-digital",
+   "articles": 6
+  },
+  {
+   "id": "bcc/reglements/2015/002-relatif-a-la-definition-des-fonds-propres-des",
+   "kind": "reglement",
+   "number": "002/2015/BCC/DSBR",
+   "date": "2015-01-28",
+   "title": "Règlement n° 002 /2015/BCC/DSBR du 28 janvier 2015 relatif a la définition des fonds propres des établissements de crédit, en application a la loi 13-003/au",
+   "source": "https://banque-comores.km/uploads/DOCUMENTS/Recueil_des_textes.pdf",
+   "record": "bccrec:reglementn0022015bccdsbrrelatifaladefinitiondesfondspropresd",
+   "text_layer": "born-digital",
+   "articles": 13
+  },
+  {
+   "id": "bcc/reglements/2015/003-relatif-aux-exigences-en-fonds-propres-pour-la",
+   "kind": "reglement",
+   "number": "003/2015/BCC/DSBR",
+   "date": "2015-01-28",
+   "title": "Règlement n° 003 /2015/ BCC/DSBR du 28 janvier 2015 relatif aux exigences en fonds propres pour la couverture des risques de crédit et de hors bilan, des risques opérationnels et des immobilisations en application a la loi 13-003/AU.",
+   "source": "https://banque-comores.km/uploads/DOCUMENTS/Recueil_des_textes.pdf",
+   "record": "bccrec:reglementn0032015bccdsbrrelatifauxexigencesenfondsproprespou",
+   "text_layer": "born-digital",
+   "articles": 11
+  },
+  {
+   "id": "bcc/reglements/2015/004-relatif-a-la-division-des-risques-et-au-controle",
+   "kind": "reglement",
+   "number": "004/2015/BCC/DSBR",
+   "date": "2015-01-28",
+   "title": "Règlement n° 004 /2015/BCC/DSBR du 28 janvier 2015 relatif à la division des risques et au contrôle des grands risques des établissements de crédit, en application a la loi 13-003/AU.",
+   "source": "https://banque-comores.km/uploads/DOCUMENTS/Recueil_des_textes.pdf",
+   "record": "bccrec:reglementn0042015bccdsbrrelatifaladivisiondesrisquesetaucont",
+   "text_layer": "born-digital",
+   "articles": 10
+  },
+  {
+   "id": "bcc/reglements/2015/005-relatif-a-la-classification-et-au-provisionnement",
+   "kind": "reglement",
+   "number": "005/2015/BCC/DSBR",
+   "date": "2015-01-28",
+   "title": "Règlement n° 005/2015/BCC/DSBR du 28 janvier 2015 relatif a la classification et au provisionnement des créances des établissements de crédit, en application a la loi 13-003/AU.",
+   "source": "https://banque-comores.km/uploads/DOCUMENTS/Recueil_des_textes.pdf",
+   "record": "bccrec:reglementn0052015bccdsbrrelatifalaclassificationetauprovisio",
+   "text_layer": "born-digital",
+   "articles": 19
+  },
+  {
+   "id": "bcc/reglements/2015/006-relative-aux-situations-comptables-periodiques-a",
+   "kind": "reglement",
+   "number": "006/2015/BCC/DSBR",
+   "date": "2015-01-28",
+   "title": "Règlement n° 006 /2015/BCC/DSBR du 28 janvier 2015 relative aux situations comptables périodiques à remettre par les établissements de crédits",
+   "source": "https://banque-comores.km/uploads/DOCUMENTS/Recueil_des_textes.pdf",
+   "record": "bccrec:reglementn0062015bccdsbrrelativeauxsituationscomptablesperio",
+   "text_layer": "born-digital",
+   "articles": 5
+  },
+  {
+   "id": "bcc/reglements/2015/007-relatif-aux-reserves-obligatoires-sur-les-depots",
+   "kind": "reglement",
+   "number": "007/2015/BCC/DSBR",
+   "date": "2015-01-28",
+   "title": "Règlement n° 007 /2015/BCC/DSBR du 28 janvier 2015 relatif aux réserves obligatoires sur les dépôts des institutions financières qui reçoivent des fonds du public en application a la loi 13-003/AU",
+   "source": "https://banque-comores.km/uploads/DOCUMENTS/Recueil_des_textes.pdf",
+   "record": "bccrec:reglementn0072015bccdsbrrelatifauxreservesobligatoiressurles",
+   "text_layer": "born-digital",
+   "articles": 12
+  },
+  {
+   "id": "bcc/reglements/2015/008-relatif-a-labrogation-de-textes-applicables-aux",
+   "kind": "reglement",
+   "number": "008/2015/BCC/DSBR",
+   "date": "2015-01-28",
+   "title": "Règlement n° 008/2015/BCC/DSBR du 28 janvier 2015 relatif a l’abrogation de textes applicables aux institutions financières",
+   "source": "https://banque-comores.km/uploads/DOCUMENTS/Recueil_des_textes.pdf",
+   "record": "bccrec:reglementn0082015bccdsbrrelatifalabrogationdetextesapplicabl",
+   "text_layer": "born-digital",
+   "articles": 0
+  },
+  {
+   "id": "bcc/reglements/2015/009-relatif-aux-mouvements-enregistres-sur-les",
+   "kind": "reglement",
+   "number": "009/2015/BCC/DSBR",
+   "date": "2015-01-28",
+   "title": "Règlement n° 009/2015/BCC/DSBR du 28 janvier 2015 relatif aux mouvements enregistres sur les comptes des correspondants extérieurs des établissements de crédit",
+   "source": "https://banque-comores.km/uploads/DOCUMENTS/Recueil_des_textes.pdf",
+   "record": "bccrec:reglementn0092015bccdsbrrelatifauxmouvementsenregistressurle",
+   "text_layer": "born-digital",
+   "articles": 6
+  },
+  {
+   "id": "bcc/reglements/2015/011-relatif-au-dispositif-de-controle-interne-de",
+   "kind": "reglement",
+   "number": "011/2015/BCC/DSBR",
+   "date": "2015-01-28",
+   "title": "Règlement n° 011/2015/BCC/DSBR du 28 janvier 2015 relatif au dispositif de contrôle interne, de gestion et de maitrise des risques des établissements de crédit",
+   "source": "https://banque-comores.km/uploads/DOCUMENTS/Recueil_des_textes.pdf",
+   "record": "bccrec:reglementn0112015bccdsbrrelatifaudispositifdecontroleinterne",
+   "text_layer": "born-digital",
+   "articles": 71
+  },
+  {
+   "id": "bcc/reglements/2015/013-relatif-au-fonctionnement-de-la-centrale-des",
+   "kind": "reglement",
+   "number": "013/2015/BCC/DSBR",
+   "date": "2015-01-28",
+   "title": "Règlement n° 013/2015/BCC/DSBR du 28 janvier 2015 relatif au fonctionnement de la centrale des risques et des incidents de paiements",
+   "source": "https://banque-comores.km/uploads/DOCUMENTS/Recueil_des_textes.pdf",
+   "record": "bccrec:reglementn0132015bccdsbrrelatifaufonctionnementdelacentraled",
+   "text_layer": "born-digital",
+   "articles": 13
+  },
+  {
+   "id": "bcc/reglements/2015/16-relatif-a-lagrement-des-institutions-financieres",
+   "kind": "reglement",
+   "number": "16/2015/bcc/dsbr",
+   "date": "2015-11-30",
+   "title": "Règlement n° 16/2015/bcc/dsbr du 30 novembre 2015 relatif à l’agrément des institutions financières, en application a la loi n°13-003/au.",
+   "source": "https://banque-comores.km/uploads/DOCUMENTS/Recueil_des_textes.pdf",
+   "record": "bccrec:reglementn162015bccdsbrrelatifalagrementdesinstitutionsfinan",
+   "text_layer": "born-digital",
+   "articles": 6
+  },
+  {
+   "id": "bcc/reglements/2015/17-relatif-a-lagrement-des-dirigeants-responsables",
+   "kind": "reglement",
+   "number": "17/2015/bcc/dsbr",
+   "date": "2015-11-30",
+   "title": "Règlement n° 17/2015/bcc/dsbr du 30 novembre 2015 relatif a l’agrément des dirigeants responsables des institutions financières, en application de la loi 13-003/au.",
+   "source": "https://banque-comores.km/uploads/DOCUMENTS/Recueil_des_textes.pdf",
+   "record": "bccrec:reglementn172015bccdsbrrelatifalagrementdesdirigeantsrespons",
+   "text_layer": "born-digital",
+   "articles": 7
+  },
+  {
+   "id": "bcc/reglements/2015/18-relatif-a-lagrement-des-commissaires-aux-comptes",
+   "kind": "reglement",
+   "number": "18/2015/bcc/dsbr",
+   "date": "2015-11-30",
+   "title": "Règlement n° 18/2015/bcc/dsbr du 30 novembre 2015 relatif a l’agrément des commissaires aux comptes, en application a la loi n°13-003/AU",
+   "source": "https://banque-comores.km/uploads/DOCUMENTS/Recueil_des_textes.pdf",
+   "record": "bccrec:reglementn182015bccdsbrrelatifalagrementdescommissairesauxco",
+   "text_layer": "born-digital",
+   "articles": 6
+  },
+  {
+   "id": "bcc/reglements/2015/19-relatif-a-certaines-dispositions",
+   "kind": "reglement",
+   "number": "19/2015/bcc/dsbr",
+   "date": "2015-11-30",
+   "title": "Règlement n° 19/2015/bcc/dsbr du 30 novembre 2015 relatif a certaines dispositions organisationnelles des institutions financières décentralisées (IFD), en application a la loi n°13-003/au.",
+   "source": "https://banque-comores.km/uploads/DOCUMENTS/Recueil_des_textes.pdf",
+   "record": "bccrec:reglementn192015bccdsbrrelatifacertainesdispositionsorganisa",
+   "text_layer": "born-digital",
+   "articles": 2
+  },
+  {
    "id": "codes/code-de-hygiene",
    "kind": "loi",
    "number": "23-015/AU",
@@ -323,6 +510,17 @@
    "articles": 82
   },
   {
+   "id": "decrets/1987/87-005-portant-reglementation-des-relations-financieres",
+   "kind": "decret",
+   "number": "87-005/PR",
+   "date": "1987-01-16",
+   "title": "DECRET n° 87-005/PR du 16 janvier 1987 , PORTANT REGLEMENTATION DES RELATIONS FINANCIERES ENTRE LA REPUBLIQUE FEDERALE ISLAMIQUE DES COMORES ET L’ETRANGER",
+   "source": "https://banque-comores.km/uploads/DOCUMENTS/Recueil_des_textes.pdf",
+   "record": "bccrec:decretn87005prportantreglementationdesrelationsfinancieresen",
+   "text_layer": "born-digital",
+   "articles": 16
+  },
+  {
    "id": "decrets/1992/92-059-portant-principes-generaux-de-creation-d",
    "kind": "decret",
    "number": "92-059/PR",
@@ -332,6 +530,17 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC001524/decret-n-93-115-pr-portant-mission-organisation-et-attributi-com-1993",
    "text_layer": "publisher-ocr",
    "articles": 9
+  },
+  {
+   "id": "decrets/1996/96-215-portant-publication-de-la-loi-constitutionnelle",
+   "kind": "decret",
+   "number": "96-215/PR",
+   "date": "1996-10-30",
+   "title": "DECRET n° 96-215/PR du 30 octobre 1996 Portant publication de la loi constitutionnelle du 20 octobre 1996",
+   "source": "http://web.archive.org/web/20240619184513id_/http://www.comores-droit.com/wp-content/dossier/constitutions/constitutiondu30octobre1996.pdf",
+   "record": "http://web.archive.org/web/20240619184513id_/http://www.comores-droit.com/wp-content/dossier/constitutions/constitutiondu30octobre1996.pdf",
+   "text_layer": "born-digital",
+   "articles": 73
   },
   {
    "id": "decrets/2000/00-062-portant-administration-provisoire-des-chambres-de",
@@ -409,6 +618,17 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC146219/decret-n-15-052-pr-portant-constatation-des-infractions-sani-com-2015",
    "text_layer": "born-digital",
    "articles": 27
+  },
+  {
+   "id": "decrets/2015/15-187-modifiant-et-completant-certaines-dispositions",
+   "kind": "decret",
+   "number": "15-187/PR",
+   "date": "2015-11-27",
+   "title": "DECRET n° 15-187/PR du 27 novembre 2015 MODIFIANT ET COMPLETANT CERTAINES DISPOSITIONS PORTANT SUR LES SAISIES ET ATTRIBUTIONS",
+   "source": "https://banque-comores.km/uploads/DOCUMENTS/Recueil_des_textes.pdf",
+   "record": "bccrec:decretn15187prmodifiantetcompletantcertainesdispositionsport",
+   "text_layer": "born-digital",
+   "articles": 3
   },
   {
    "id": "decrets/2023/23-045-portant-creation-attribution-organisation-et",
@@ -596,6 +816,17 @@
    "record": "https://www.wipo.int/wipolex/en/legislation/details/8840",
    "text_layer": "born-digital",
    "articles": 32
+  },
+  {
+   "id": "lois/1969/69-1161",
+   "kind": "loi",
+   "number": "69-1161",
+   "date": "1969-12-24",
+   "title": "Loi n°69-1161 du 24 décembre 1969 ;",
+   "source": "http://web.archive.org/web/20220813233108id_/http://www.comores-droit.com/wp-content/dossier/bancaire/Decret%2087-005.pdf",
+   "record": "http://web.archive.org/web/20220813233108id_/http://www.comores-droit.com/wp-content/dossier/bancaire/Decret%2087-005.pdf",
+   "text_layer": "born-digital",
+   "articles": 16
   },
   {
    "id": "lois/1979/79-004-accordant-lautonomie-de-gestion-financiere-et",
@@ -915,6 +1146,17 @@
    "record": "recueil:p146",
    "text_layer": "born-digital",
    "articles": 0
+  },
+  {
+   "id": "lois/1985/85-018-http-www-comores-droit-com-titre-i-l-impot",
+   "kind": "loi",
+   "number": "85-018/AF",
+   "date": "1985-12-24",
+   "title": "LOI n° 85-018/AF du 24 décembre 1985) http://www.comores-droit.com TITRE I L'IMPOT GENERAL SUR LE REVENU 11 - CHAMP D'APPLICATION Art",
+   "source": "http://web.archive.org/web/20130928180801id_/http://comores-droit.com/code/Generaldesimpots.pdf",
+   "record": "http://web.archive.org/web/20130928180801id_/http://comores-droit.com/code/Generaldesimpots.pdf",
+   "text_layer": "born-digital",
+   "articles": 344
   },
   {
    "id": "lois/1985/85-020-portant-institution-dun-diplome-detat-dinfirmier",
@@ -1575,6 +1817,28 @@
    "record": "https://faolex.fao.org/en/documents/LEX-FAOC239625/decret-n-12-141-pr-portant-promulgation-de-la-loi-n-12-001-a-com-2012",
    "text_layer": "publisher-ocr",
    "articles": 38
+  },
+  {
+   "id": "lois/2012/12-008-relative-a-la-loi-portant-lutte-contre-le",
+   "kind": "loi",
+   "number": "12-008/AU",
+   "date": "2012-06-28",
+   "title": "LOI N°12-008/AU DU 28 JUIN 2012, RELATIVE A LA LOI PORTANT LUTTE CONTRE LE BLANCHIMENT D'ARGENT ET LE FINANCEMENT DU TERRORISME",
+   "source": "https://banque-comores.km/uploads/DOCUMENTS/Recueil_des_textes.pdf",
+   "record": "bccrec:loin12008audu28juin2012relativealaloiportantluttecontrelebla",
+   "text_layer": "born-digital",
+   "articles": 79
+  },
+  {
+   "id": "lois/2012/12-011-relative-a-la-loi-portant-reglementation-et",
+   "kind": "loi",
+   "number": "12-011/AU",
+   "date": "2012-06-28",
+   "title": "LOI N°12-011/AU DU 28 JUIN 2012, RELATIVE A LA LOI PORTANT REGLEMENTATION ET ORGANISATION DU CREDIT BAIL EN UNION DES COMORES",
+   "source": "https://banque-comores.km/uploads/DOCUMENTS/Recueil_des_textes.pdf",
+   "record": "bccrec:loin12011audu28juin2012relativealaloiportantreglementationet",
+   "text_layer": "born-digital",
+   "articles": 65
   },
   {
    "id": "lois/2012/12-021-portant-creation-de-la-caisse-nationale-de",
