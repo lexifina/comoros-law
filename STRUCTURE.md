@@ -13,6 +13,7 @@ d'entrée en vigueur retenu, avec les trailers `In-force` et `In-force-evidence`
 | `decrets/<année>/<numéro>-<objet>/` | les décrets |
 | `arretes/<année>/<numéro>-<objet>/` | les arrêtés |
 | `deliberations/<année>/<numéro>-<objet>/` | les délibérations de l'Assemblée territoriale (période coloniale) |
+| `bcc/reglements/`, `bcc/instructions/`, `bcc/circulaires/`, `bcc/decisions/` (puis `<année>/<numéro>-<objet>/`) | textes normatifs de la Banque centrale des Comores |
 | `catalogue/`, `un-treaties/`, `wipo-treaties/`, `legal-system/` | faits (catalogue WIPO Lex, actes conventionnels, Wikidata) ; pas de texte de loi |
 
 Dans chaque dossier de texte : `README.md` (intitulé, source, date et son fondement, couche texte), `visas.md`,
