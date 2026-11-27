@@ -12,6 +12,10 @@ This file is written by the build on 2026-10-30, the day the source data was ret
 | FAOLEX records for the Comoros (from the public sitemaps) and their PDFs | <https://faolex.fao.org/> | 2026-11-26 | Official texts (Bangui Agreement, Annex VII, art. 6); FAO terms, credit FAOLEX |
 | WIPO Lex law records (French PDFs) | <https://www.wipo.int/wipolex/en/members/profile/KM> | 2026-11-26 | Official texts; WIPO content CC BY 4.0 |
 | Ministère des Finances, WordPress media listing | <https://finances.gouv.km/wp-json/wp/v2/media> | 2026-11-26 | Official texts |
+| Recueil des textes législatifs d'ordre général 1979-2005, tome I (Assemblée de l'Union), comores-droit.com copy via the Internet Archive | <http://web.archive.org/web/20240621190600id_/http://www.comores-droit.com/wp-content/dossier/Recueil.pdf> | 2026-11-27 | Official texts |
+| Banque centrale des Comores, Recueil des textes (2015) | <https://banque-comores.km/uploads/DOCUMENTS/Recueil_des_textes.pdf> | 2026-11-27 | Official texts |
+| Banque centrale des Comores, earlier recueil, comores-droit.com copy via the Internet Archive | <http://web.archive.org/web/20140110111321id_/http://comores-droit.com/receuil/recueilbcc.pdf> | 2026-11-27 | Official texts |
+| comores-droit.com PDFs (site down, HTTP 500), via the Internet Archive | <http://web.archive.org/> | 2026-11-27 | Official texts |
 
 The law text (`constitution/`, `codes/`, `lois/`, `ordonnances/`, `decrets/`, `arretes/`, `deliberations/`) was added on
 2026-11-26 by a separate runner, `km_build.py acts` (kept with Lexifina's build scripts): it reads each record, keeps
@@ -19,6 +23,13 @@ only PDFs with a usable text layer (no OCR), takes the kind, number and date fro
 or FAOLEX's `date_of_text` when the title has none), splits the text one file per article, and commits one version
 per text at 12:00 Indian/Comoro on that date, appended on top of the history below. Held texts (scans, broken text
 layers, unparsed titles, English translations) are listed in the runner's state, not in this repository.
+
+On 2026-11-27 the same runner added: the acts of the Assemblée de l'Union's Recueil (`recueil.py` cuts it at each act's
+state heading; the day is the promulgation decree's, else the adoption formula's, else the Recueil's table; a text
+whose number and day disagree is held), the normative texts listed in the tables of the two Banque centrale
+compilations (individual approvals and appointments left out; the day is the text's own signature formula), and
+comores-droit.com PDFs read through the Internet Archive. A day is taken from a signature formula only when it is
+printed cleanly (`Moroni, le 28 janvier 2015`); scanned stamps are not read, and those texts are held.
 
 Every word of law in this repository comes from these sources. Lexifina reads them and records each act's dated versions, and the laws that made each change, in one corpus file. This repository is built from that file.
 
