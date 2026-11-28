@@ -16,3 +16,5 @@ Il fait partie de [lexifina/global-law](https://github.com/lexifina/global-law),
 **Dates.** Chaque commit est daté à midi (Indian/Comoro) du jour du texte ou de son décret de promulgation, repris dans le trailer `In-force:` ; la date du Journal officiel n'est pas donnée par ces sources. Avant 1970, git ne connaissant pas ces dates, le commit est daté du 1er janvier 1970 et le vrai jour figure dans l'objet et dans `In-force:`.
 
 **Licence.** Voir [`LICENSE`](LICENSE). Les apports de Lexifina (arborescence, messages de commit, outils) sont sous CC0 1.0.
+
+Internet Archive copies of justice.gouv.km (the live site is never contacted): 2 acts carry a `Source-copy: Internet Archive` trailer; the history was rebuilt once to insert them by date.
