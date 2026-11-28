@@ -104,3 +104,5 @@ From [lexifina/global-law](https://github.com/lexifina/global-law):
 - [performance/](https://github.com/lexifina/global-law/tree/main/performance): how fast the tools are, measured
 - [visualisations/](https://github.com/lexifina/global-law/tree/main/visualisations): charts and bridges across the world's law
 - [Vulnerabilities](https://github.com/lexifina/global-law/tree/main/vulnerabilities): mistakes in legislation as published
+
+Internet Archive copies of justice.gouv.km (the live site is never contacted): 2 acts carry a `Source-copy: Internet Archive` trailer; the history was rebuilt once to insert them by date.
