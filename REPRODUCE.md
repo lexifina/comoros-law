@@ -95,3 +95,5 @@ The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
 - none
+
+Internet Archive copies of justice.gouv.km (the live site is never contacted): 2 acts carry a `Source-copy: Internet Archive` trailer; the history was rebuilt once to insert them by date.
